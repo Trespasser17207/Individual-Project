@@ -22,12 +22,11 @@ public class CameraController : MonoBehaviour
     void Update()
     {
         look = mouse.delta.ReadValue();
-        Debug.Log(look);
 
         xRot -= look.y;
         xRot = Mathf.Clamp(xRot, -90f, 90f);
 
-        transform.localRotation = Quaternion.Euler(xRot, 0f, 0f);
-        transform.parent.rotation = Quaternion.Euler(0f, 0f, look.y);
+        transform.localRotation = Quaternion.Euler(xRot, 0, 0);
+        transform.parent.Rotate(0f, look.x, 0f);
     }
 }

@@ -207,7 +207,7 @@ Transform:
   m_GameObject: {fileID: 330585543}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.698, z: 0.193}
+  m_LocalPosition: {x: 0, y: 0.6980001, z: 0.193}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -457,7 +457,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1303471982061638510, guid: 03d3813d50d45fa4191c4562debcf6e4, type: 3}
       propertyPath: m_Constraints
-      value: 80
+      value: 112
       objectReference: {fileID: 0}
     - target: {fileID: 3527219616457601573, guid: 03d3813d50d45fa4191c4562debcf6e4, type: 3}
       propertyPath: m_Name
@@ -503,6 +503,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5484596467712527667, guid: 03d3813d50d45fa4191c4562debcf6e4, type: 3}
+      propertyPath: camera
+      value: 
+      objectReference: {fileID: 330585545}
     - target: {fileID: 5484596467712527667, guid: 03d3813d50d45fa4191c4562debcf6e4, type: 3}
       propertyPath: speedMultiplier
       value: 3
