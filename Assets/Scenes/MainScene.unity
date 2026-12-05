@@ -272,11 +272,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CameraController
   sensX: 0.5
   sensY: 0.5
---- !u!1 &398397255 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 722980916771481886, guid: fd7ea5e379272ee4690411ed4a576424, type: 3}
-  m_PrefabInstance: {fileID: 1046921099}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &410087039
 GameObject:
   m_ObjectHideFlags: 0
@@ -542,6 +537,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -1811710532026799506, guid: fd7ea5e379272ee4690411ed4a576424, type: 3}
+      propertyPath: m_XDrive.maximumForce
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -1811710532026799506, guid: fd7ea5e379272ee4690411ed4a576424, type: 3}
+      propertyPath: m_YDrive.maximumForce
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -1811710532026799506, guid: fd7ea5e379272ee4690411ed4a576424, type: 3}
+      propertyPath: m_ZDrive.maximumForce
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 722980916771481886, guid: fd7ea5e379272ee4690411ed4a576424, type: 3}
       propertyPath: m_Name
       value: PhysCube
@@ -588,7 +595,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7214106378863724838, guid: fd7ea5e379272ee4690411ed4a576424, type: 3}
       propertyPath: m_Mass
-      value: 1
+      value: 2.5
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -733,8 +740,7 @@ MonoBehaviour:
   objectLayer:
     serializedVersion: 2
     m_Bits: 8
-  pickedUpObject: {fileID: 398397255}
-  pickupDistance: 10
+  pickupDistance: 2.5
 --- !u!1 &1732726937
 GameObject:
   m_ObjectHideFlags: 0
