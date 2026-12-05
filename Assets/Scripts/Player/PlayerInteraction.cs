@@ -11,20 +11,62 @@ public class PlayerInteraction : MonoBehaviour
     [SerializeField] Transform anchor;
     [SerializeField] LayerMask objectLayer;
 
-    private GameObject pickedUpObject;
+    public GameObject pickedUpObject;
     private Rigidbody anchorRb;
     private ConfigurableJoint joint;
 
-    
 
     [Header("Physics Settings")]
     [SerializeField] private float pickupDistance;
+
+    private void Start()
+    {
+        joint = pickedUpObject.GetComponent<ConfigurableJoint>();
+        anchorRb = anchor.GetComponent<Rigidbody>();
+    }
 
     public void Interact(InputAction.CallbackContext context)
     {
         if (context.started)
         {
-            Debug.DrawRay(cam.transform.position, cam.transform.forward, Color.red, 2);
+            joint.connectedBody = anchorRb;
+            JointDrive drive = new JointDrive
+            {
+                positionSpring = 30,
+                positionDamper = 1,
+                maximumForce = Mathf.Infinity
+            };
+
+            joint.xDrive = drive;
+            joint.yDrive = drive;
+            joint.zDrive = drive;
+
+        }
+
+        else if (context.canceled)
+        {
+            JointDrive drive = new JointDrive
+            {
+                positionSpring = 30,
+                positionDamper = 1,
+                maximumForce = 0
+            };
+
+            joint.xDrive = drive;
+            joint.yDrive = drive;
+            joint.zDrive = drive;
+
+            joint.connectedBody = null;
+        }
+    }
+
+}
+
+
+/*
+ * 
+ * 
+ * Debug.DrawRay(cam.transform.position, cam.transform.forward, Color.red, 2);
             RaycastHit hit;
             if (Physics.Raycast(cam.transform.position, cam.transform.forward, out hit, pickupDistance))
             {
@@ -37,12 +79,4 @@ public class PlayerInteraction : MonoBehaviour
 
                 }
             }
-        }
-
-        else if (context.canceled)
-        {
-            pickedUpObject = null;
-        }
-    }
-
-}
+*/
