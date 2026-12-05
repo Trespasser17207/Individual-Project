@@ -26,7 +26,7 @@ public class CameraController : MonoBehaviour
         xRot -= look.y;
         xRot = Mathf.Clamp(xRot, -90f, 90f);
 
-        transform.localRotation = Quaternion.Euler(xRot, 0, 0);
-        transform.parent.Rotate(0f, look.x, 0f);
+        transform.localRotation = Quaternion.Euler(xRot * sensY, 0, 0);
+        transform.parent.Rotate(0f, look.x * sensX, 0f);
     }
 }
