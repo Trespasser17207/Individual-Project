@@ -24,7 +24,7 @@ public class CameraController : MonoBehaviour
         look = mouse.delta.ReadValue();
 
         xRot -= look.y;
-        xRot = Mathf.Clamp(xRot, -90f, 90f);
+        xRot = Mathf.Clamp(xRot, -120f, 120f);
 
         transform.localRotation = Quaternion.Euler(xRot * sensY, 0, 0);
         transform.parent.Rotate(0f, look.x * sensX, 0f);
