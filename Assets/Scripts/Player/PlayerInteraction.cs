@@ -33,7 +33,7 @@ public class PlayerInteraction : MonoBehaviour
                 if (Physics.Raycast(cam.transform.position, cam.transform.forward, out hit, pickupDistance, objectLayer))
                 {
                     
-                    if (hit.transform.gameObject.layer != objectLayer)
+                    if (hit.transform.gameObject.layer != objectLayer && hit.transform.gameObject.GetComponent<ConfigurableJoint>() != null)
                     {
                         Debug.Log(hit.transform.gameObject);
                         pickedUpObject = hit.transform.gameObject;
@@ -41,8 +41,8 @@ public class PlayerInteraction : MonoBehaviour
                         joint.connectedBody = anchorRb;
                         JointDrive drive = new JointDrive
                         {
-                            positionSpring = 30,
-                            positionDamper = 1,
+                            positionSpring = 200,
+                            positionDamper = 5,
                             maximumForce = Mathf.Infinity
                         };
 
@@ -57,18 +57,35 @@ public class PlayerInteraction : MonoBehaviour
         else if (context.canceled && joint != null)
         {
             joint = pickedUpObject.GetComponent<ConfigurableJoint>();
-            JointDrive drive = new JointDrive
+
+            if (pickedUpObject.tag != "StopperCube")
             {
-                positionSpring = 30,
-                positionDamper = 1,
-                maximumForce = 0
-            };
+                JointDrive drive = new JointDrive
+                {
+                    positionSpring = 30,
+                    positionDamper = 1,
+                    maximumForce = 0
+                };
 
-            joint.xDrive = drive;
-            joint.yDrive = drive;
-            joint.zDrive = drive;
+                joint.xDrive = drive;
+                joint.yDrive = drive;
+                joint.zDrive = drive;
+            }
 
-            joint.connectedBody = null;
+            else
+            {
+                JointDrive drive = new JointDrive
+                {
+                    positionSpring = 1500,
+                    positionDamper = 20,
+                    maximumForce = Mathf.Infinity
+                };
+
+                joint.xDrive = drive;
+                joint.yDrive = drive;
+                joint.zDrive = drive;
+            }
+                joint.connectedBody = null;
         }
     }
 

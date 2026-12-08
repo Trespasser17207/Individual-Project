@@ -17,6 +17,7 @@ public class PlayerMovement : MonoBehaviour
 
     public Camera camera; // players camera
     public float speedMultiplier; // public player speed attribute
+    public LayerMask floorLayer;
 
 
     private void Start()
@@ -28,6 +29,18 @@ public class PlayerMovement : MonoBehaviour
     public void Move(InputAction.CallbackContext context)
     {
         inputDirection = context.ReadValue<Vector2>(); // read value from Input Action
+    }
+
+    public void Jump(InputAction.CallbackContext context)
+    {
+        RaycastHit hit;
+        if (context.started && Physics.Raycast(gameObject.transform.position, -gameObject.transform.up, out hit, 1))
+        {
+            if (hit.transform.gameObject != null)
+            {
+                rb.AddForce(gameObject.transform.up * 1250);
+            }
+        }
     }
 
     private void Update()

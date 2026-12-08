@@ -6,12 +6,11 @@ public class PressurePadLogic : MonoBehaviour
 
     public Material nonActivatedMaterial;
     public Material ActivatedMaterial;
-    private Rigidbody buttonRB;
 
-    private bool buttonActivated;
+    private bool buttonActivated = false;
     void Start()
     {
-        buttonActivated = false;
+
     }
 
     // Update is called once per frame

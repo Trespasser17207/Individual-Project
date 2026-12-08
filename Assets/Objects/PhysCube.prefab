@@ -30,9 +30,9 @@ Transform:
   m_GameObject: {fileID: 722980916771481886}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.183, y: -4.68, z: 4.57}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalPosition: {x: 0.9, y: 0.52999914, z: 5.58}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -69,7 +69,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: d64b3de88a248094981439aad7d2ef78, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -122,7 +122,7 @@ Rigidbody:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 722980916771481886}
   serializedVersion: 5
-  m_Mass: 1
+  m_Mass: 2
   m_LinearDamping: 1
   m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
@@ -197,19 +197,19 @@ ConfigurableJoint:
     serializedVersion: 4
     positionSpring: 30
     positionDamper: 1
-    maximumForce: 3.4028233e+38
+    maximumForce: 0
     useAcceleration: 0
   m_YDrive:
     serializedVersion: 4
     positionSpring: 30
     positionDamper: 1
-    maximumForce: 3.4028233e+38
+    maximumForce: 0
     useAcceleration: 0
   m_ZDrive:
     serializedVersion: 4
     positionSpring: 30
     positionDamper: 1
-    maximumForce: 3.4028233e+38
+    maximumForce: 0
     useAcceleration: 0
   m_TargetRotation: {x: 0, y: 0, z: 0, w: 1}
   m_TargetAngularVelocity: {x: 0, y: 0, z: 0}
