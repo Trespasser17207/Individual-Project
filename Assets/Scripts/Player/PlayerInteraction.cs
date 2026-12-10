@@ -77,7 +77,7 @@ public class PlayerInteraction : MonoBehaviour
                 JointDrive drive = new JointDrive
                 {
                     positionSpring = 1500,
-                    positionDamper = 20,
+                    positionDamper = 12,
                     maximumForce = Mathf.Infinity
                 };
 
