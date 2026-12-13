@@ -8,15 +8,15 @@ using Unity.Mathematics;
 
 public class PlayerMovement : MonoBehaviour
 {
-    private Vector2 inputDirection; // X and Y values from input system
-    private Rigidbody rb; // rigidbody
-    private Vector3 playerForward; // vector3 used for setting the above input direction (2 dimentional) as a 3 dimentional vector
+    private Vector2 inputDirection; 
+    private Rigidbody rb;
+    private Vector3 playerForward; 
     private Vector3 playerRight;
     private Vector3 playerInput;
 
 
-    public Camera camera; // players camera
-    public float speedMultiplier; // public player speed attribute
+    public Camera camera; 
+    public float speedMultiplier; 
     public LayerMask floorLayer;
 
 
@@ -34,11 +34,16 @@ public class PlayerMovement : MonoBehaviour
     public void Jump(InputAction.CallbackContext context)
     {
         RaycastHit hit;
-        if (context.started && Physics.Raycast(gameObject.transform.position, -gameObject.transform.up, out hit, 1))
+        Debug.DrawLine(gameObject.transform.position, gameObject.transform.position - new Vector3 (0,1.2f,0), Color.red, 2f);
+        if (context.started)
         {
-            if (hit.collider != null)
+            if (Physics.Raycast(gameObject.transform.position, -gameObject.transform.up, out hit, 1.2f))
             {
-                rb.AddForce(gameObject.transform.up * 1250);
+                Debug.Log(hit.transform.gameObject);
+                if (hit.collider != null)
+                {
+                    rb.AddForce(gameObject.transform.up * 1250);
+                }
             }
         }
     }
