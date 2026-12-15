@@ -1,3 +1,4 @@
+using Unity.Hierarchy;
 using UnityEngine;
 
 public class PressurePadLogic : MonoBehaviour
@@ -6,6 +7,7 @@ public class PressurePadLogic : MonoBehaviour
 
     public Material nonActivatedMaterial;
     public Material ActivatedMaterial;
+    public GameObject door;
 
     private bool buttonActivated = false;
     void Start()
@@ -20,11 +22,13 @@ public class PressurePadLogic : MonoBehaviour
         {
             pressurePadButton.GetComponent<MeshRenderer>().material = ActivatedMaterial;
             buttonActivated = true;
+            door.SetActive(false);
         }
         else
         {
             pressurePadButton.GetComponent<MeshRenderer>().material = nonActivatedMaterial;
             buttonActivated = false;
+            door.SetActive(true);
         }
     }
 }

@@ -167,6 +167,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5165484635812471057, guid: d85f4a2509c71a944878f094d824cd92, type: 3}
+      propertyPath: door
+      value: 
+      objectReference: {fileID: 1053882484}
     - target: {fileID: 5351955831148058760, guid: d85f4a2509c71a944878f094d824cd92, type: 3}
       propertyPath: m_LocalPosition.y
       value: 0.63
@@ -661,6 +665,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: eb777970d85916c48b92bbee7cd36229, type: 3}
+--- !u!1 &1053882484 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5371705343261983486, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
+  m_PrefabInstance: {fileID: 2099565593069719421}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1178418488
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1151,6 +1160,63 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 80303230}
   m_SourcePrefab: {fileID: 100100000, guid: 81aeb981e39c90a4c9fc1879a609087b, type: 3}
+--- !u!1001 &1928749721
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1417414211001924056, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 24.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417414211001924056, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417414211001924056, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417414211001924056, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417414211001924056, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417414211001924056, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417414211001924056, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417414211001924056, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417414211001924056, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417414211001924056, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5371705343261983486, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
+      propertyPath: m_Name
+      value: Laser Gate (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
 --- !u!1001 &1942610332
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1289,6 +1355,91 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: fd7ea5e379272ee4690411ed4a576424, type: 3}
+--- !u!1001 &2099565593069719421
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1417414211001924056, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 5.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417414211001924056, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417414211001924056, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417414211001924056, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417414211001924056, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417414211001924056, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417414211001924056, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417414211001924056, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417414211001924056, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1417414211001924056, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2822774384033379612, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e15532e42d5a2d84fbc0ad021767a2c3, type: 2}
+    - target: {fileID: 3173755817538593231, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e15532e42d5a2d84fbc0ad021767a2c3, type: 2}
+    - target: {fileID: 3388559456271408468, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e15532e42d5a2d84fbc0ad021767a2c3, type: 2}
+    - target: {fileID: 4621499573723739106, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e15532e42d5a2d84fbc0ad021767a2c3, type: 2}
+    - target: {fileID: 5371705343261983486, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
+      propertyPath: m_Name
+      value: Laser Gate
+      objectReference: {fileID: 0}
+    - target: {fileID: 5855348568270488472, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e15532e42d5a2d84fbc0ad021767a2c3, type: 2}
+    - target: {fileID: 7124696926076896357, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e15532e42d5a2d84fbc0ad021767a2c3, type: 2}
+    - target: {fileID: 8171632952162818710, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e15532e42d5a2d84fbc0ad021767a2c3, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 665581dc016ea6d4cbdc6ad04d96d055, type: 3}
 --- !u!1001 &5144267859942738258
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1364,3 +1515,5 @@ SceneRoots:
   - {fileID: 317472168}
   - {fileID: 1261229330}
   - {fileID: 1978886163}
+  - {fileID: 2099565593069719421}
+  - {fileID: 1928749721}
