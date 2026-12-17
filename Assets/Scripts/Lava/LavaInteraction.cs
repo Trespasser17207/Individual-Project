@@ -2,15 +2,22 @@ using UnityEngine;
 
 public class LavaInteraction : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    private BoxCollider collider;
+
+    [Header("Pickup Settings")]
+    [SerializeField] GameObject Player;
+
+    private void Start()
     {
-        
+        collider = gameObject.GetComponent<BoxCollider>();
     }
 
-    // Update is called once per frame
-    void Update()
+    private void OnTriggerEnter(Collider other)
     {
-        
+        Debug.Log(other.gameObject.name);
+        if (other.gameObject != Player)
+        {
+
+        }
     }
 }

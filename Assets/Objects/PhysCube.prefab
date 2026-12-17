@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 2331636590097266971}
   - component: {fileID: 7214106378863724838}
   - component: {fileID: -1811710532026799506}
+  - component: {fileID: 7665473686628735752}
   m_Layer: 3
   m_Name: PhysCube
   m_TagString: Untagged
@@ -243,3 +244,15 @@ ConfigurableJoint:
   m_EnablePreprocessing: 1
   m_MassScale: 1
   m_ConnectedMassScale: 1
+--- !u!114 &7665473686628735752
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 722980916771481886}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a04f91ba18c82004bacb35f7ac4e1c93, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LavaBurnabaility

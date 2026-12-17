@@ -35,7 +35,6 @@ public class PlayerInteraction : MonoBehaviour
                     
                     if (hit.transform.gameObject.layer != objectLayer && hit.transform.gameObject.GetComponent<ConfigurableJoint>() != null)
                     {
-                        Debug.Log(hit.transform.gameObject);
                         pickedUpObject = hit.transform.gameObject;
                         joint = pickedUpObject.GetComponent<ConfigurableJoint>();
                         joint.connectedBody = anchorRb;

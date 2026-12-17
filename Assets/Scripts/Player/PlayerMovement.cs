@@ -39,7 +39,6 @@ public class PlayerMovement : MonoBehaviour
         {
             if (Physics.Raycast(gameObject.transform.position, -gameObject.transform.up, out hit, 1.2f))
             {
-                Debug.Log(hit.transform.gameObject);
                 if (hit.collider != null)
                 {
                     rb.AddForce(gameObject.transform.up * 1250);
