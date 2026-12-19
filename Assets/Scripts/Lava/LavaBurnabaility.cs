@@ -9,11 +9,11 @@ public class LavaBurnabaility : MonoBehaviour
     [SerializeField] Transform spawnPoint;
 
 
-    void burn()
+    public void burn()
     {
         if (CanBurn)
         {
-
+            transform.position = spawnPoint.position;
         }
     } 
 }
