@@ -24,9 +24,9 @@ public class CameraController : MonoBehaviour
         look = mouse.delta.ReadValue();
 
         xRot -= look.y;
-        xRot = Mathf.Clamp(xRot, -120f, 120f);
+        xRot = Mathf.Clamp(xRot, -120f, 120f); // clamping the players up/down look values so tey cant invert their head
 
-        transform.localRotation = Quaternion.Euler(xRot * sensY, 0, 0);
-        transform.parent.Rotate(0f, look.x * sensX, 0f);
+        transform.localRotation = Quaternion.Euler(xRot * sensY, 0, 0); //rotate the camera up/down
+        transform.parent.Rotate(0f, look.x * sensX, 0f); // rotate the player capsule on the Y axis
     }
 }

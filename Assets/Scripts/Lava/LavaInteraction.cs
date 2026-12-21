@@ -8,7 +8,7 @@ public class LavaInteraction : MonoBehaviour
     [Header("Pickup Settings")]
     [SerializeField] GameObject Player;
 
-    private HealthSystem playerHealthSys;
+    private HealthSystem playerHealthSys; // health system instance
 
     private float damage;
     private float timer;
@@ -22,40 +22,39 @@ public class LavaInteraction : MonoBehaviour
 
     private void Update()
     {
-        timer += Time.deltaTime;
-        if (timer > 1f)
+        timer += Time.deltaTime; // add to timer with time
+        if (timer > 1f) // if one second has passed
         {
-            if (playerInLava && Player != null)
+            if (playerInLava && Player != null) // player in lava?
             {
-                int randomDamage = Random.Range(50, 100);
-                playerHealthSys.burn(randomDamage);
+                int randomDamage = Random.Range(50, 100); // determine damage
+                playerHealthSys.burn(randomDamage); // deal damage to player
                 Debug.Log(playerInLava);
             }
             
-            timer = 0f;
+            timer = 0f; // reset timer
         }
     }
 
     private void OnTriggerEnter(Collider other)
     {
-        if (other.gameObject != Player && other != null)
+        if (other.gameObject != Player && other != null) // if object in lava is not the player
         {
-            LavaBurnabaility otherBurnability = (LavaBurnabaility)other.GetComponent(typeof(LavaBurnabaility));
-            if (otherBurnability != null)
+            LavaBurnabaility otherBurnability = (LavaBurnabaility)other.GetComponent(typeof(LavaBurnabaility)); // check for burnablilty
+            if (otherBurnability != null) // has burnability
             {
-                otherBurnability.burn();
+                otherBurnability.burn(); // burn
             }
             
         }
-        else
+        else // object in lava is the player
         {
             playerInLava = true;
-
         }
     }
     private void OnTriggerExit(Collider other)
     {
-        if (other.gameObject == Player)
+        if (other.gameObject == Player) // player exits lava
         {
             playerInLava = false;
         }
