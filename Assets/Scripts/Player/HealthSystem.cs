@@ -19,6 +19,9 @@ public class HealthSystem : MonoBehaviour
         health = maxHealth;
         Player = gameObject;
         mouse = Mouse.current;
+
+        //starting the background music as soon as the player spawns
+        AudioManager.instance.playBackgroundMusic(AudioManager.SoundType.backgroundMusic);
       
     }
 
@@ -28,6 +31,7 @@ public class HealthSystem : MonoBehaviour
         {
             health -= damage;
             healthBar.sizeDelta = new Vector2 (health, 50);
+            AudioManager.instance.Play(AudioManager.SoundType.Burn);
         }
         else
         {

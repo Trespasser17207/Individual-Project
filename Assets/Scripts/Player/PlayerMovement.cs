@@ -40,6 +40,7 @@ public class PlayerMovement : MonoBehaviour
                 if (hit.collider != null)
                 {
                     rb.AddForce(gameObject.transform.up * 1250);
+                    AudioManager.instance.Play(AudioManager.SoundType.Jump);
                 }
             }
         }
