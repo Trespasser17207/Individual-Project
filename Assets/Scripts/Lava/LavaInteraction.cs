@@ -23,10 +23,9 @@ public class LavaInteraction : MonoBehaviour
     private void Update()
     {
         timer += Time.deltaTime;
-        Debug.Log(timer);
         if (timer > 1f)
         {
-            if (playerInLava)
+            if (playerInLava && Player != null)
             {
                 int randomDamage = Random.Range(50, 100);
                 playerHealthSys.burn(randomDamage);
@@ -39,11 +38,14 @@ public class LavaInteraction : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        Debug.Log(other.gameObject.name);
-        if (other.gameObject != Player)
+        if (other.gameObject != Player && other != null)
         {
             LavaBurnabaility otherBurnability = (LavaBurnabaility)other.GetComponent(typeof(LavaBurnabaility));
-            otherBurnability.burn();
+            if (otherBurnability != null)
+            {
+                otherBurnability.burn();
+            }
+            
         }
         else
         {

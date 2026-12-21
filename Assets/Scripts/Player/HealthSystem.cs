@@ -1,5 +1,6 @@
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class HealthSystem : MonoBehaviour
 {
@@ -8,11 +9,17 @@ public class HealthSystem : MonoBehaviour
     private float health, maxHealth;
     private GameObject Player;
 
+    public GameObject cam;
+
+    Mouse mouse;
+
     void Start()
     {
         maxHealth = 500f;
         health = maxHealth;
         Player = gameObject;
+        mouse = Mouse.current;
+      
     }
 
     public void burn(int damage)
@@ -24,7 +31,17 @@ public class HealthSystem : MonoBehaviour
         }
         else
         {
-            //death
+            Vector3 cameraPos = Camera.main.transform.position;
+            Quaternion cameraRot = Camera.main.transform.rotation;
+            GameObject newCam = Instantiate(cam, cameraPos, cameraRot);
+            Destroy(Player);
+            newCam.gameObject.SetActive(true);
+            Destroy(newCam.GetComponent<CameraController>());
+            DeathScreen.instance.EnableDeathScreen();
+            Cursor.lockState = CursorLockMode.None;
+            Cursor.visible = true;
         }
+
+        Debug.Log(health);
     }
 }
